@@ -1,0 +1,29 @@
+# Video files
+*.mp4
+*.MOV
+*.avi
+*.mkv
+*.mov
+
+# YOLO model weights
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
